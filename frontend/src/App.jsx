@@ -1,121 +1,84 @@
-import { useState } from 'react'
 import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <div className="app">
+      <nav className="navbar">
+        <h2 className="logo">Her<span>Voice</span></h2>
+
+        <div className="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#process">How It Works</a>
         </div>
-        <div>
-          <h1>Get started</h1>
+
+        <button className="login-btn">Login</button>
+      </nav>
+
+      <main>
+        <section className="hero-section" id="home">
+          <div className="hero-content">
+            <p className="tagline">YOUR VOICE MATTERS</p>
+
+            <h1>
+              Speak Up.
+              <br />
+              Be Heard.
+              <br />
+              <span>Feel Safe.</span>
+            </h1>
+
+            <p className="description">
+              A secure university case management platform
+              designed to receive, manage, and investigate
+              harassment and misconduct complaints.
+            </p>
+
+            <button className="report-btn">
+              Submit a Complaint
+            </button>
+          </div>
+
+          <div className="hero-image">
+            <img src={heroImg} alt="HerVoice support illustration" />
+          </div>
+        </section>
+
+        <section className="about-section" id="about">
+          <h2>About HerVoice</h2>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            HerVoice provides a confidential and organized
+            platform for handling university complaints
+            and supporting a safe campus environment.
           </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+        </section>
 
-      <div className="ticks"></div>
+        <section className="process-section" id="process">
+          <h2>How It Works</h2>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+          <div className="process-cards">
+            <div className="process-card">
+              <h3>01. Submit</h3>
+              <p>Submit your complaint through the platform.</p>
+            </div>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+            <div className="process-card">
+              <h3>02. Review</h3>
+              <p>The responsible office reviews the complaint.</p>
+            </div>
+
+            <div className="process-card">
+              <h3>03. Investigation</h3>
+              <p>Assigned investigators handle the case.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>© 2026 HerVoice | Debre Berhan University</p>
+      </footer>
+    </div>
   )
 }
 
