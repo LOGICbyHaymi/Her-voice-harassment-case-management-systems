@@ -1,5 +1,5 @@
 
-import './Login.css'
+import './login.css'
 
 function Login() {
   return (
@@ -42,3 +42,4 @@ function Login() {
 }
 
 export default Login
+
