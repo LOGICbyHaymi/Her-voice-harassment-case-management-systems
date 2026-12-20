@@ -1,0 +1,86 @@
+
+.staff-dashboard {
+  min-height: 75vh;
+  padding: 50px 8%;
+  background: #fff5f9;
+}
+
+.staff-dashboard h1 {
+  color: #682b59;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.staff-dashboard > p {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.staff-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.staff-stat {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.staff-stat h2 {
+  color: #d34c85;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.staff-stat p {
+  color: #666;
+}
+
+.complaints-table {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.complaints-table h2 {
+  color: #682b59;
+  margin-bottom: 20px;
+}
+
+.complaints-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+.complaints-table th,
+.complaints-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.complaints-table th {
+  color: #682b59;
+  background: #fff5f9;
+}
+
+.complaints-table td {
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .staff-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .staff-dashboard {
+    padding: 35px 5%;
+  }
+}
