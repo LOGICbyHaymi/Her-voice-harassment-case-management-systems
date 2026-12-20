@@ -1,55 +1,124 @@
+
+/* Main Complaint Container */
 .complaint-container {
+  width: 90%;
   max-width: 650px;
-  margin: 60px auto;
-  padding: 40px;
-  background: white;
-  border-radius: 15px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin: 50px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
 }
 
+/* Heading */
 .complaint-container h1 {
-  color: #702b5c;
   text-align: center;
+  color: #6b214f;
+  font-size: 28px;
   margin-bottom: 10px;
 }
 
+/* Description */
 .complaint-container p {
   text-align: center;
-  color: #777;
-  margin-bottom: 30px;
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 15px;
 }
 
+/* Form Layout */
 .complaint-container form {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
+/* Labels */
 .complaint-container label {
   font-weight: 600;
   color: #333;
+  margin-top: 8px;
+  font-size: 14px;
 }
 
+/* Input Fields */
 .complaint-container input,
 .complaint-container select,
 .complaint-container textarea {
+  width: 100%;
   padding: 13px;
   border: 1px solid #ddd;
   border-radius: 7px;
-  font-size: 15px;
-  margin-bottom: 12px;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s;
 }
 
+/* Focus Effect */
+.complaint-container input:focus,
+.complaint-container select:focus,
+.complaint-container textarea:focus {
+  border-color: #8e326a;
+  box-shadow: 0 0 5px rgba(142, 50, 106, 0.15);
+}
+
+/* Textarea */
+.complaint-container textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* File Upload */
+.complaint-container input[type="file"] {
+  background: #faf5f8;
+  border: 1px dashed #b66b91;
+  cursor: pointer;
+  padding: 12px;
+}
+
+/* File Hint */
+.complaint-container .file-hint {
+  text-align: left;
+  font-size: 12px;
+  color: #777;
+  margin: 0;
+}
+
+/* Submit Button */
 .complaint-container button {
+  margin-top: 18px;
   padding: 14px;
-  background: #702b5c;
+  background: #8e326a;
   color: white;
   border: none;
   border-radius: 7px;
-  cursor: pointer;
   font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
 }
 
+/* Button Hover */
 .complaint-container button:hover {
-  background: #a43d7c;
+  background: #6b214f;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .complaint-container {
+    width: 95%;
+    margin: 25px auto;
+    padding: 22px;
+  }
+
+  .complaint-container h1 {
+    font-size: 23px;
+  }
+
+  .complaint-container button {
+    width: 100%;
+  }
 }
