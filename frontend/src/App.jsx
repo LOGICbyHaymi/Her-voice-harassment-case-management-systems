@@ -1,7 +1,7 @@
 
 import heroImg from './assets/hero.png'
 import ComplaintForm from './pages/complaintForm'
-import Login from './pages/login'
+import Login from "./pages/Login.jsx";
 import TrackComplaint from './pages/TrackComplaint'
 import Notifications from './pages/Notifications'
 import StaffDashboard from './pages/StaffDashboard'
