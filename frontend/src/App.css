@@ -20,12 +20,14 @@ body {
   min-height: 100vh;
 }
 
+/* NAVBAR */
 .navbar {
-  height: 80px;
+  min-height: 80px;
   padding: 0 8%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
   background: white;
   box-shadow: 0 2px 12px rgba(0,0,0,0.05);
 }
@@ -50,8 +52,18 @@ body {
   font-weight: 600;
 }
 
+.nav-links a:hover {
+  color: #d34c85;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .login-btn {
-  padding: 11px 28px;
+  padding: 11px 22px;
   border: none;
   border-radius: 8px;
   background: #682b59;
@@ -59,6 +71,7 @@ body {
   cursor: pointer;
 }
 
+/* HERO SECTION */
 .hero-section {
   min-height: 550px;
   padding: 70px 10%;
@@ -113,12 +126,14 @@ body {
   background: #d34c85;
 }
 
+/* HERO IMAGE */
 .hero-image img {
   width: 100%;
   max-width: 380px;
   border-radius: 20px;
 }
 
+/* ABOUT AND PROCESS */
 .about-section,
 .process-section {
   padding: 75px 10%;
@@ -163,6 +178,7 @@ body {
   line-height: 1.6;
 }
 
+/* FOOTER */
 footer {
   background: #34243c;
   color: white;
@@ -170,13 +186,22 @@ footer {
   padding: 25px;
 }
 
+/* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
   .navbar {
     padding: 15px 5%;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .nav-links {
     display: none;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
   }
 
   .hero-section {

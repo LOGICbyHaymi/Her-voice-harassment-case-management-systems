@@ -1,43 +1,92 @@
 
 import heroImg from './assets/hero.png'
 import ComplaintForm from './pages/complaintForm'
+import Login from './pages/login'
+import TrackComplaint from './pages/TrackComplaint'
 import './App.css'
 import { useState } from 'react'
 
 function App() {
   const [showComplaint, setShowComplaint] = useState(false)
+  const [showLogin, setShowLogin] = useState(false)
+  const [showTrack, setShowTrack] = useState(false)
+
+  const goHome = () => {
+    setShowComplaint(false)
+    setShowLogin(false)
+    setShowTrack(false)
+  }
 
   return (
     <div className="app">
 
       {/* Navigation Bar */}
       <nav className="navbar">
+
         <h2 className="logo">
           Her<span>Voice</span>
         </h2>
 
         <div className="nav-links">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#process">How It Works</a>
+          <a href="#home" onClick={goHome}>Home</a>
+          <a href="#about" onClick={goHome}>About</a>
+          <a href="#process" onClick={goHome}>How It Works</a>
         </div>
 
-        <button className="login-btn">
-          Login
-        </button>
+        <div className="nav-actions">
+
+          <button
+            className="login-btn"
+            onClick={() => {
+              setShowTrack(true)
+              setShowLogin(false)
+              setShowComplaint(false)
+            }}
+          >
+            Track Complaint
+          </button>
+
+          <button
+            className="login-btn"
+            onClick={() => {
+              setShowLogin(true)
+              setShowTrack(false)
+              setShowComplaint(false)
+            }}
+          >
+            Login
+          </button>
+
+        </div>
+
       </nav>
 
       {/* Conditional Rendering */}
-      {showComplaint ? (
+
+      {showLogin ? (
 
         <div>
-          <button
-            className="report-btn"
-            onClick={() => setShowComplaint(false)}
-          >
+          <button className="report-btn" onClick={goHome}>
             Back to Home
           </button>
+          <Login />
+        </div>
 
+      ) : showTrack ? (
+
+        <div>
+          <button className="report-btn" onClick={goHome}>
+            Back to Home
+          </button>
+          <TrackComplaint />
+        </div>
+
+      ) : showComplaint ? (
+
+        <div>
+          <button className="report-btn" onClick={goHome}>
+            Back to Home
+          </button>
           <ComplaintForm />
         </div>
 
@@ -70,7 +119,11 @@ function App() {
 
               <button
                 className="report-btn"
-                onClick={() => setShowComplaint(true)}
+                onClick={() => {
+                  setShowComplaint(true)
+                  setShowLogin(false)
+                  setShowTrack(false)
+                }}
               >
                 Submit a Complaint
               </button>
