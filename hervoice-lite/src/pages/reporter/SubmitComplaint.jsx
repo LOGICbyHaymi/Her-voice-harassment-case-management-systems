@@ -17,7 +17,12 @@ export default function SubmitComplaint() {
     const e = {}
     if (!form.title.trim()) e.title = 'Title is required.'
     if (!form.description.trim()) e.description = 'Description is required.'
-    if (form.description.trim().length < 30) e.description = 'Please provide more detail (at least 30 characters).'
+    else if (form.description.trim().length < 30) e.description = 'Please provide more detail (at least 30 characters).'
+    if (form.incidentDate) {
+      const todayDate = new Date()
+      const today = `${todayDate.getFullYear()}-${String(todayDate.getMonth() + 1).padStart(2, '0')}-${String(todayDate.getDate()).padStart(2, '0')}`
+      if (form.incidentDate > today) e.incidentDate = 'Incident date cannot be in the future.'
+    }
     return e
   }
 
@@ -102,21 +107,22 @@ export default function SubmitComplaint() {
 
           <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <div className="form-group">
-              <label className="form-label">Complaint Title <span>*</span></label>
-              <input className="form-input" placeholder="Brief description of the incident (e.g. 'Inappropriate comments in class')"
+              <label className="form-label" htmlFor="complaint-title">Complaint Title <span>*</span></label>
+              <input id="complaint-title" name="title" className="form-input" placeholder="Brief description of the incident (e.g. 'Inappropriate comments in class')"
                 value={form.title} onChange={e => setForm(f => ({ ...f, title: e.target.value }))} />
               {errors.title && <span className="form-error"><AlertCircle size={12} />{errors.title}</span>}
             </div>
 
             <div className="form-group">
-              <label className="form-label">Incident Date <span style={{ color: 'var(--color-text-muted)', fontWeight: 400 }}>(optional)</span></label>
-              <input className="form-input" type="date" value={form.incidentDate}
+              <label className="form-label" htmlFor="incident-date">Incident Date <span style={{ color: 'var(--color-text-muted)', fontWeight: 400 }}>(optional)</span></label>
+              <input id="incident-date" name="incidentDate" className="form-input" type="date" value={form.incidentDate}
                 onChange={e => setForm(f => ({ ...f, incidentDate: e.target.value }))} />
+              {errors.incidentDate && <span className="form-error"><AlertCircle size={12} />{errors.incidentDate}</span>}
             </div>
 
             <div className="form-group">
-              <label className="form-label">Detailed Description <span>*</span></label>
-              <textarea className="form-textarea" style={{ minHeight: 160 }}
+              <label className="form-label" htmlFor="complaint-description">Detailed Description <span>*</span></label>
+              <textarea id="complaint-description" name="description" className="form-textarea" style={{ minHeight: 160 }}
                 placeholder="Describe the incident in detail. Include what happened, who was involved (if safe to do so), where it occurred, and any other relevant information."
                 value={form.description} onChange={e => setForm(f => ({ ...f, description: e.target.value }))} />
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
