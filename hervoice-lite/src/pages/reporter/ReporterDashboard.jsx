@@ -40,7 +40,7 @@ export default function ReporterDashboard() {
             Track and manage your complaint submissions here.
           </p>
         </div>
-        <Link to="/reporter/submit" className="btn btn-primary">
+        <Link to="/reporter/submit" className="btn btn-primary" aria-label="Submit a complaint">
           <Plus size={16} /> Submit Complaint
         </Link>
       </div>
@@ -57,13 +57,16 @@ export default function ReporterDashboard() {
       <div className="card">
         <div style={{ padding: '20px 24px', borderBottom: '1px solid var(--color-border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <h3 style={{ fontSize: 15, fontWeight: 700, color: 'var(--color-text-primary)' }}>My Complaints</h3>
-          <Link to="/reporter/complaints" style={{ fontSize: 13, color: 'var(--color-secondary)', fontWeight: 600 }}>View all</Link>
+          <Link to="/reporter/complaints" aria-label="View all my complaints" style={{ fontSize: 13, color: 'var(--color-secondary)', fontWeight: 600 }}>View all</Link>
         </div>
         {loading ? <LoadingSpinner message="Loading complaints…" /> : complaints.length === 0 ? (
           <EmptyState title="No complaints yet" message="You haven't submitted any complaints. Click 'Submit Complaint' to get started." />
         ) : (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
+              <caption style={{ position: 'absolute', width: 1, height: 1, padding: 0, margin: -1, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', whiteSpace: 'nowrap', border: 0 }}>
+                Recent complaints submitted by this reporter
+              </caption>
               <thead>
                 <tr>
                   <th>Reference</th>
@@ -81,7 +84,7 @@ export default function ReporterDashboard() {
                     <td>{formatDate(c.submittedAt)}</td>
                     <td><StatusBadge status={c.status} /></td>
                     <td>
-                      <Link to={`/reporter/complaints/${c.id}`} className="btn btn-ghost btn-sm" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                      <Link to={`/reporter/complaints/${c.id}`} aria-label={`View complaint ${c.referenceNumber}`} className="btn btn-ghost btn-sm" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                         <Eye size={13} /> View
                       </Link>
                     </td>
