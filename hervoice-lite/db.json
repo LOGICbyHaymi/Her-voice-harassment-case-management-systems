@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Gender Affairs Officer",
+      "email": "gender@demo.com",
+      "password": "demo123",
+      "role": "gender_affairs",
+      "createdAt": "2024-01-10T08:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "name": "Dr. Samuel Osei",
+      "email": "investigator@demo.com",
+      "password": "demo123",
+      "role": "investigator",
+      "createdAt": "2024-01-10T08:00:00.000Z"
+    },
+    {
+      "id": "u3",
+      "name": "Prof. Abena Mensah",
+      "email": "president@demo.com",
+      "password": "demo123",
+      "role": "president",
+      "createdAt": "2024-01-10T08:00:00.000Z"
+    },
+    {
+      "id": "u4",
+      "name": "Akosua Boateng",
+      "email": "reporter@demo.com",
+      "password": "demo123",
+      "role": "reporter",
+      "createdAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "u1797880691899",
+      "name": "firdos abdu",
+      "email": "firdosabdu223@gmail.com",
+      "password": "123456@",
+      "role": "reporter",
+      "createdAt": "2026-12-21T19:18:11.899Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "c1",
+      "referenceNumber": "HVL-2024-0001",
+      "reporterId": "u4",
+      "title": "Inappropriate comments during lecture",
+      "description": "During a lecture on February 3rd, a lecturer made several inappropriate and demeaning comments directed at female students. The remarks were humiliating and created a hostile learning environment. Multiple students witnessed the incident.",
+      "incidentDate": "2024-02-03",
+      "submittedAt": "2024-02-05T09:14:00.000Z",
+      "status": "RECOMMENDATION APPROVED",
+      "assignedInvestigatorId": "u2",
+      "investigatorAccepted": true,
+      "acceptedAt": "2024-02-08T09:00:00.000Z",
+      "forwardedToPresident": true,
+      "approvedAt": "2024-02-20T14:30:00.000Z"
+    },
+    {
+      "id": "c2",
+      "referenceNumber": "HVL-2024-0002",
+      "reporterId": "u4",
+      "title": "Unwanted physical contact in lab session",
+      "description": "A teaching assistant repeatedly made unwanted physical contact under the pretext of helping with lab equipment. This occurred on two separate occasions in the chemistry laboratory.",
+      "incidentDate": "2024-02-10",
+      "submittedAt": "2024-02-11T14:22:00.000Z",
+      "status": "RECOMMENDATION APPROVED",
+      "assignedInvestigatorId": "u2",
+      "investigatorAccepted": true,
+      "acceptedAt": "2024-02-12T10:00:00.000Z",
+      "forwardedToPresident": true,
+      "approvedAt": "2026-12-21T19:44:33.855Z"
+    },
+    {
+      "id": "c3",
+      "referenceNumber": "HVL-2024-0003",
+      "reporterId": "u4",
+      "title": "Harassment via university email",
+      "description": "I have been receiving unsolicited and inappropriate messages through my university email from an individual who identified themselves as a senior staff member.",
+      "incidentDate": "2024-02-14",
+      "submittedAt": "2024-02-15T11:05:00.000Z",
+      "status": "INVESTIGATION IN PROGRESS",
+      "assignedInvestigatorId": "u2",
+      "investigatorAccepted": true,
+      "acceptedAt": "2026-12-21T19:43:46.987Z",
+      "forwardedToPresident": false,
+      "approvedAt": null
+    },
+    {
+      "id": "c4",
+      "referenceNumber": "HVL-2024-0004",
+      "reporterId": "u4",
+      "title": "Discriminatory grading practices",
+      "description": "I believe my academic work has been graded unfairly compared to male peers. Despite submitting equivalent or superior work, I consistently receive lower marks.",
+      "incidentDate": "2024-02-18",
+      "submittedAt": "2024-02-19T16:40:00.000Z",
+      "status": "SUBMITTED",
+      "assignedInvestigatorId": null,
+      "investigatorAccepted": false,
+      "acceptedAt": null,
+      "forwardedToPresident": false,
+      "approvedAt": null
+    },
+    {
+      "id": "c1797880926694nz1e",
+      "referenceNumber": "HVL-2026-0005",
+      "reporterId": "u1797880691899",
+      "title": "psychological abuse",
+      "description": "i am very stressed i am afraid",
+      "incidentDate": "2026-03-23",
+      "submittedAt": "2026-12-21T19:22:06.694Z",
+      "status": "ASSIGNED TO INVESTIGATOR",
+      "assignedInvestigatorId": "u2",
+      "investigatorAccepted": false,
+      "acceptedAt": null,
+      "forwardedToPresident": false,
+      "approvedAt": null
+    },
+    {
+      "id": "c17978821354065crm",
+      "referenceNumber": "HVL-2026-0006",
+      "reporterId": "u1797880691899",
+      "title": "dxfcghjkl;.vdfz",
+      "description": "xcfgvhjkl;/'c m;sdfkepgkwrojgb",
+      "incidentDate": "2026-05-24",
+      "submittedAt": "2026-12-21T19:42:15.406Z",
+      "status": "SUBMITTED",
+      "assignedInvestigatorId": null,
+      "forwardedToPresident": false,
+      "approvedAt": null
+    }
+  ],
+  "investigationReports": [
+    {
+      "id": "r1",
+      "complaintId": "c1",
+      "investigatorId": "u2",
+      "summary": "Investigation into reported inappropriate comments made by a lecturer during a February lecture session, covering witness accounts and lecturer admission.",
+      "findings": "Investigation confirmed the incident occurred as described. Three witnesses corroborated the complainant's account. The lecturer admitted to making the remarks but claimed they were 'merely jokes.' A review of the classroom environment revealed a pattern of similar behavior reported informally by other students.",
+      "recommendation": "The lecturer should receive a formal written warning, undergo mandatory sensitization training, and be placed under supervision for one academic semester. A formal apology to affected students is also recommended.",
+      "submittedAt": "2024-02-15T10:00:00.000Z"
+    },
+    {
+      "id": "r2",
+      "complaintId": "c2",
+      "investigatorId": "u2",
+      "summary": "Investigation into repeated unwanted physical contact by a teaching assistant in the chemistry laboratory on two separate dates in February.",
+      "findings": "The investigation found credible evidence supporting the complainant's account. CCTV footage from the laboratory corridor and testimony from two other students confirmed inappropriate physical contact occurred on both dates. The teaching assistant denied intent but acknowledged the contact.",
+      "recommendation": "The teaching assistant should be immediately suspended from student-facing duties pending a disciplinary hearing. Counseling support should be made available to the complainant.",
+      "submittedAt": "2024-02-18T15:30:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "l1",
+      "complaintId": "c1",
+      "action": "Complaint submitted",
+      "performedBy": "u4",
+      "performedAt": "2024-02-05T09:14:00.000Z"
+    },
+    {
+      "id": "l2",
+      "complaintId": "c1",
+      "action": "Status changed to UNDER REVIEW",
+      "performedBy": "u1",
+      "performedAt": "2024-02-06T10:00:00.000Z"
+    },
+    {
+      "id": "l3",
+      "complaintId": "c1",
+      "action": "Assigned to investigator Dr. Samuel Osei",
+      "performedBy": "u1",
+      "performedAt": "2024-02-07T11:00:00.000Z"
+    },
+    {
+      "id": "l4",
+      "complaintId": "c1",
+      "action": "Case accepted by investigator",
+      "performedBy": "u2",
+      "performedAt": "2024-02-08T09:00:00.000Z"
+    },
+    {
+      "id": "l5",
+      "complaintId": "c1",
+      "action": "Investigation report submitted",
+      "performedBy": "u2",
+      "performedAt": "2024-02-15T10:00:00.000Z"
+    },
+    {
+      "id": "l6",
+      "complaintId": "c1",
+      "action": "Report forwarded to President",
+      "performedBy": "u1",
+      "performedAt": "2024-02-17T09:00:00.000Z"
+    },
+    {
+      "id": "l7",
+      "complaintId": "c1",
+      "action": "Recommendation approved by President",
+      "performedBy": "u3",
+      "performedAt": "2024-02-20T14:30:00.000Z"
+    },
+    {
+      "id": "l8",
+      "complaintId": "c2",
+      "action": "Complaint submitted",
+      "performedBy": "u4",
+      "performedAt": "2024-02-11T14:22:00.000Z"
+    },
+    {
+      "id": "l9",
+      "complaintId": "c2",
+      "action": "Assigned to investigator Dr. Samuel Osei",
+      "performedBy": "u1",
+      "performedAt": "2024-02-11T16:00:00.000Z"
+    },
+    {
+      "id": "l10",
+      "complaintId": "c2",
+      "action": "Case accepted by investigator",
+      "performedBy": "u2",
+      "performedAt": "2024-02-12T10:00:00.000Z"
+    },
+    {
+      "id": "l11",
+      "complaintId": "c2",
+      "action": "Investigation report submitted",
+      "performedBy": "u2",
+      "performedAt": "2024-02-18T15:30:00.000Z"
+    },
+    {
+      "id": "l12",
+      "complaintId": "c2",
+      "action": "Report forwarded to President",
+      "performedBy": "u1",
+      "performedAt": "2024-02-19T09:00:00.000Z"
+    },
+    {
+      "id": "l13",
+      "complaintId": "c3",
+      "action": "Complaint submitted",
+      "performedBy": "u4",
+      "performedAt": "2024-02-15T11:05:00.000Z"
+    },
+    {
+      "id": "l14",
+      "complaintId": "c3",
+      "action": "Assigned to investigator Dr. Samuel Osei",
+      "performedBy": "u1",
+      "performedAt": "2024-02-16T09:00:00.000Z"
+    },
+    {
+      "id": "l15",
+      "complaintId": "c4",
+      "action": "Complaint submitted",
+      "performedBy": "u4",
+      "performedAt": "2024-02-19T16:40:00.000Z"
+    },
+    {
+      "id": "l1797880926723llrp",
+      "complaintId": "c1797880926694nz1e",
+      "action": "Complaint submitted",
+      "performedBy": "u1797880691899",
+      "performedAt": "2026-12-21T19:22:06.723Z"
+    },
+    {
+      "id": "l1797882135437f156",
+      "complaintId": "c17978821354065crm",
+      "action": "Complaint submitted",
+      "performedBy": "u1797880691899",
+      "performedAt": "2026-12-21T19:42:15.437Z"
+    },
+    {
+      "id": "l1797882179172x4em",
+      "complaintId": "c3",
+      "action": "Assigned to investigator Dr. Samuel Osei",
+      "performedBy": "u1",
+      "performedAt": "2026-12-21T19:42:59.172Z"
+    },
+    {
+      "id": "l1797882201474dg4d",
+      "complaintId": "c1797880926694nz1e",
+      "action": "Assigned to investigator Dr. Samuel Osei",
+      "performedBy": "u1",
+      "performedAt": "2026-12-21T19:43:21.474Z"
+    },
+    {
+      "id": "l179788222702079lt",
+      "complaintId": "c3",
+      "action": "Case accepted by investigator Dr. Samuel Osei",
+      "performedBy": "u2",
+      "performedAt": "2026-12-21T19:43:47.020Z"
+    },
+    {
+      "id": "l1797882230817b6l1",
+      "complaintId": "c3",
+      "action": "Investigation started by Dr. Samuel Osei",
+      "performedBy": "u2",
+      "performedAt": "2026-12-21T19:43:50.817Z"
+    },
+    {
+      "id": "l17978822738897gv3",
+      "complaintId": "c2",
+      "action": "Recommendation approved by President",
+      "performedBy": "u3",
+      "performedAt": "2026-12-21T19:44:33.889Z"
+    }
+  ]
+}
