@@ -44,6 +44,15 @@
   .awareness-support-grid {
     grid-template-columns: 1fr !important;
   }
+
+  .awareness-cta > div:last-child {
+    flex-wrap: wrap !important;
+  }
+
+  .awareness-cta .btn {
+    max-width: 100%;
+    justify-content: center;
+  }
 }
 
 @media (max-width: 480px) {
