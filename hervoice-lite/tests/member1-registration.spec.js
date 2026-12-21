@@ -21,7 +21,7 @@ test('registration page fits a mobile viewport', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/register')
 
-  await expect(page.getByText('Create an Account', { exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Create an Account' })).toBeVisible()
   const hasHorizontalOverflow = await page.evaluate(
     () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
   )
