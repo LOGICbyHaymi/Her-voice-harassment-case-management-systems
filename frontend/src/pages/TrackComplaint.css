@@ -1,0 +1,93 @@
+
+.track-container {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: #faf5f8;
+}
+
+.track-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 35px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.track-card h1 {
+  text-align: center;
+  color: #6b214f;
+  margin-bottom: 12px;
+}
+
+.track-card > p {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.track-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.track-card label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.track-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.track-card input:focus {
+  outline: none;
+  border-color: #8e326a;
+  box-shadow: 0 0 5px rgba(142, 50, 106, 0.15);
+}
+
+.track-card button {
+  margin-top: 18px;
+  padding: 14px;
+  background: #8e326a;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.track-card button:hover {
+  background: #6b214f;
+}
+
+.track-note {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.track-note p {
+  color: #777;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .track-card {
+    padding: 24px;
+  }
+}
