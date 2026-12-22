@@ -63,33 +63,39 @@ export default function LoginPage() {
             )}
 
             <div className="form-group">
-              <label className="form-label">Email Address <span>*</span></label>
+              <label className="form-label" htmlFor="login-email">Email Address <span>*</span></label>
               <div style={{ position: 'relative' }}>
                 <Mail size={16} style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'var(--color-text-muted)' }} />
                 <input
+                  id="login-email"
+                  name="email"
                   className="form-input"
                   style={{ paddingLeft: 38 }}
                   type="email"
                   placeholder="your@email.com"
                   value={form.email}
                   onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
+                  autoComplete="email"
                 />
               </div>
             </div>
 
             <div className="form-group">
-              <label className="form-label">Password <span>*</span></label>
+              <label className="form-label" htmlFor="login-password">Password <span>*</span></label>
               <div style={{ position: 'relative' }}>
                 <Lock size={16} style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)', color: 'var(--color-text-muted)' }} />
                 <input
+                  id="login-password"
+                  name="password"
                   className="form-input"
                   style={{ paddingLeft: 38, paddingRight: 42 }}
                   type={showPass ? 'text' : 'password'}
                   placeholder="••••••••"
                   value={form.password}
                   onChange={e => setForm(f => ({ ...f, password: e.target.value }))}
+                  autoComplete="current-password"
                 />
-                <button type="button" onClick={() => setShowPass(s => !s)} style={{
+                <button type="button" aria-label={showPass ? 'Hide password' : 'Show password'} onClick={() => setShowPass(s => !s)} style={{
                   position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)',
                   background: 'none', border: 'none', cursor: 'pointer', color: 'var(--color-text-muted)',
                   display: 'flex',

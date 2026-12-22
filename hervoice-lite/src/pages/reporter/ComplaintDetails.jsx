@@ -37,7 +37,7 @@ export default function ComplaintDetails() {
   return (
     <DashboardLayout title="Complaint Details">
       <div style={{ maxWidth: 800, margin: '0 auto' }}>
-        <button className="btn btn-ghost btn-sm" onClick={() => navigate(-1)} style={{ marginBottom: 20 }}>
+        <button type="button" aria-label="Go back to previous page" className="btn btn-ghost btn-sm" onClick={() => navigate(-1)} style={{ marginBottom: 20 }}>
           <ArrowLeft size={15} /> Back
         </button>
 

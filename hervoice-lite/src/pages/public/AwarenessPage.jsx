@@ -3,12 +3,13 @@ import {
   Shield, AlertCircle, Users, Lock, ChevronRight,
   FileText, Search, CheckCircle, Phone, Heart, HelpCircle
 } from 'lucide-react'
+import './AwarenessPage.css'
 
 export default function AwarenessPage() {
   return (
-    <div style={{ fontFamily: 'var(--font-family)' }}>
+    <div className="awareness-page" style={{ fontFamily: 'var(--font-family)' }}>
       {/* Navbar */}
-      <nav style={{
+      <nav className="awareness-nav" style={{
         background: 'var(--color-primary)', padding: '0 40px',
         display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         height: 68, position: 'sticky', top: 0, zIndex: 100,
@@ -34,7 +35,7 @@ export default function AwarenessPage() {
       </nav>
 
       {/* Hero */}
-      <section style={{
+      <section className="awareness-hero" style={{
         background: 'linear-gradient(135deg, var(--color-primary) 0%, #1a4080 50%, #0d6b60 100%)',
         padding: '80px 40px 90px', textAlign: 'center', color: '#fff',
       }}>
@@ -67,7 +68,7 @@ export default function AwarenessPage() {
       </section>
 
       {/* Stats strip */}
-      <div style={{ background: '#fff', borderBottom: '1px solid var(--color-border)', padding: '24px 40px' }}>
+      <div className="awareness-stats" style={{ background: '#fff', borderBottom: '1px solid var(--color-border)', padding: '24px 40px' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', display: 'flex', justifyContent: 'space-around', flexWrap: 'wrap', gap: 20 }}>
           {[
             { num: '100%', label: 'Confidential Process' },
@@ -84,7 +85,7 @@ export default function AwarenessPage() {
       </div>
 
       {/* Awareness cards */}
-      <section style={{ padding: '64px 40px', background: 'var(--color-off-white)' }}>
+      <section className="awareness-types" style={{ padding: '64px 40px', background: 'var(--color-off-white)' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 48 }}>
             <h2 style={{ fontSize: 30, fontWeight: 800, color: 'var(--color-primary)', marginBottom: 10 }}>Understanding Harassment</h2>
@@ -112,7 +113,7 @@ export default function AwarenessPage() {
       </section>
 
       {/* How it works */}
-      <section style={{ padding: '64px 40px', background: '#fff' }}>
+      <section className="awareness-process" style={{ padding: '64px 40px', background: '#fff' }}>
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 48 }}>
             <h2 style={{ fontSize: 30, fontWeight: 800, color: 'var(--color-primary)', marginBottom: 10 }}>How the Process Works</h2>
@@ -153,8 +154,8 @@ export default function AwarenessPage() {
       </section>
 
       {/* Support info */}
-      <section style={{ padding: '64px 40px', background: 'var(--color-off-white)' }}>
-        <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
+      <section className="awareness-support" style={{ padding: '64px 40px', background: 'var(--color-off-white)' }}>
+        <div className="awareness-support-grid" style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
           <div className="card" style={{ padding: 28, borderLeft: '4px solid var(--color-secondary)' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14 }}>
               <Lock size={20} color="var(--color-secondary)" />
@@ -181,7 +182,7 @@ export default function AwarenessPage() {
       </section>
 
       {/* FAQ */}
-      <section style={{ padding: '64px 40px', background: '#fff' }}>
+      <section className="awareness-faq" style={{ padding: '64px 40px', background: '#fff' }}>
         <div style={{ maxWidth: 740, margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: 40 }}>
             <h2 style={{ fontSize: 28, fontWeight: 800, color: 'var(--color-primary)', marginBottom: 8 }}>Frequently Asked Questions</h2>
@@ -206,7 +207,7 @@ export default function AwarenessPage() {
       </section>
 
       {/* CTA */}
-      <section style={{
+      <section className="awareness-cta" style={{
         background: 'linear-gradient(135deg, var(--color-primary), #1a4080)',
         padding: '60px 40px', textAlign: 'center', color: '#fff',
       }}>
@@ -223,7 +224,7 @@ export default function AwarenessPage() {
       </section>
 
       {/* Footer */}
-      <footer style={{ background: 'var(--color-primary-dark)', padding: '24px 40px', textAlign: 'center' }}>
+      <footer className="awareness-footer" style={{ background: 'var(--color-primary-dark)', padding: '24px 40px', textAlign: 'center' }}>
         <div style={{ color: 'rgba(255,255,255,0.4)', fontSize: 12 }}>
           © 2024 HerVoice Lite — University Harassment Reporting System · Academic Demonstration Project
         </div>
