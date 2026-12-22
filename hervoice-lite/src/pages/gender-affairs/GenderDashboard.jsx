@@ -37,6 +37,7 @@ export default function GenderDashboard() {
   const FILTERS = [
     { key: 'all', label: 'All Cases' },
     { key: 'new', label: `New (${counts.newComplaints})` },
+    { key: 'under_review', label: `Under Review (${counts.underReview})` },
     { key: 'pending_acceptance', label: `Pending Acceptance (${counts.assignedPending})` },
     { key: 'active', label: `Active (${counts.accepted + counts.inProgress})` },
     { key: 'report_ready', label: `Reports Ready (${counts.reportReady})` },
@@ -46,6 +47,7 @@ export default function GenderDashboard() {
   const filtered = complaints.filter(c => {
     if (filter === 'all') return true
     if (filter === 'new') return c.status === 'SUBMITTED'
+    if (filter === 'under_review') return c.status === 'UNDER REVIEW'
     if (filter === 'pending_acceptance') return c.status === 'ASSIGNED TO INVESTIGATOR' && !c.investigatorAccepted
     if (filter === 'active') return ['CASE ACCEPTED', 'INVESTIGATION IN PROGRESS'].includes(c.status)
     if (filter === 'report_ready') return c.status === 'REPORT SUBMITTED'
